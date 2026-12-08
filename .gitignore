@@ -20,3 +20,11 @@ output/
 *.MOV
 *.mov
 *.mp4
+*.mp4
+*.mov
+*.MOV
+*.task
+*.onnx
+__pycache__/
+.venv/
+.DS_Store
